@@ -1,0 +1,7 @@
+h1 {
+  color: #333;               /* Changes the text color */
+  font-size: 32px;           /* Standard size for main headings */
+  text-align: center;        /* Centers the heading on the page */
+  font-family: Arial, sans-serif; /* Changes the font type */
+  text-transform: uppercase; /* Makes all letters capital */
+}
